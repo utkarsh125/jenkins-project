@@ -1,16 +1,12 @@
 pipeline {
     agent any
 
-    tools {
-        nodejs 'NodeJS'  // Make sure NodeJS is configured in Jenkins Global Tool Configuration
-    }
-
     stages {
         stage('Checkout Code') {
             steps {
                 echo 'Checking out code from GitHub...'
                 git branch: 'main', 
-                    url: 'https://github.com/your-username/jenkins-typescript-project.git'
+                    url: 'https://github.com/utkarsh125/jenkins-project.git'
             }
         }
 
